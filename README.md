@@ -1,24 +1,24 @@
-# 🤖 AI Content Repurposing Agent
+#  AI Content Repurposing Agent
 
 An intelligent AI agent that extracts content from multiple sources (blogs, PDFs, YouTube videos, or plain text) and automatically repurposes it into multiple formats: summaries, LinkedIn posts, Twitter threads, and YouTube scripts. All outputs are automatically saved to structured XML files for easy integration and archival.
 
-## 🎯 Project Goal
+##  Project Goal
 
 Build an AI Agent that can:
-- 🔍 **Scan/extract content** from various sources (blogs, PDFs, YouTube transcripts)
-- 🧠 **Understand the main idea** of the content
-- ✍️ **Repurpose content** into new formats (LinkedIn posts, tweets, YouTube scripts, summaries)
+-  **Scan/extract content** from various sources (blogs, PDFs, YouTube transcripts)
+-  **Understand the main idea** of the content
+-  **Repurpose content** into new formats (LinkedIn posts, tweets, YouTube scripts, summaries)
 
-## ✅ Goal Achievement Status
+##  Goal Achievement Status
 
 | Requirement | Status | Details |
 |------------|--------|---------|
-| AI Agent Code | ✅ Complete | Python script using LangChain + Groq |
-| Content Extraction | ✅ Complete | Supports blogs, PDFs, YouTube, plain text |
-| Content Repurposing | ✅ Complete | Generates 4 formats: Summary, LinkedIn, Twitter, YouTube |
-| XML Export | ✅ Complete | Automatically saves structured XML files with metadata |
-| Documentation | ✅ Complete | This README + inline code comments |
-| Demo Video | 📹 Ready | Code is tested and ready for demo |
+| AI Agent Code |  Complete | Python script using LangChain + Groq |
+| Content Extraction |  Complete | Supports blogs, PDFs, YouTube, plain text |
+| Content Repurposing |  Complete | Generates 4 formats: Summary, LinkedIn, Twitter, YouTube |
+| XML Export |  Complete | Automatically saves structured XML files with metadata |
+| Documentation |  Complete | This README + inline code comments |
+| Demo Video |  Ready | Code is tested and ready for demo |
 
 ## 🛠️ Tools & Libraries Used
 
@@ -80,7 +80,7 @@ The agent automatically:
 - Saves all content formats in a well-structured XML format
 - Generates timestamped filenames (or uses custom filename if specified)
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -109,7 +109,7 @@ GROQ_API_KEY=your_groq_api_key_here
 python agent.py --source-type text --input "Hello, this is a test"
 ```
 
-## 📖 Usage Examples
+##  Usage Examples
 
 ### Example 1: Process a YouTube Video (Auto-save to XML)
 ```bash
@@ -180,7 +180,7 @@ The agent automatically saves all outputs to structured XML files. Each XML file
 </ContentRepurposing>
 ```
 
-## 🏗️ Architecture & Code Structure
+##  Architecture & Code Structure
 
 ### Main Components
 
@@ -221,34 +221,7 @@ The agent automatically saves all outputs to structured XML files. Each XML file
 - **XML Export**: Automatic structured output saving with metadata for easy integration
 - **Flexible Output**: Supports custom filenames or auto-generated timestamped files
 
-## 🎬 Demo Video Script
-
-### Suggested Demo Flow (1-2 minutes)
-
-1. **Introduction (10s)**
-   - "This is my AI Content Repurposing Agent built with Python and LangChain"
-
-2. **Show Input (20s)**
-   - Run: `python agent.py --source-type youtube --input "https://www.youtube.com/watch?v=VIDEO_ID"`
-   - Show the command and explain the source type
-
-3. **Show Processing (30s)**
-   - Show the agent fetching transcript
-   - Explain: "It extracts the content, processes it with Groq AI, and generates multiple formats"
-
-4. **Show Output (40s)**
-   - Display the generated:
-     - Summary with bullet points
-     - LinkedIn post
-     - Tweet thread
-     - YouTube script
-   - Highlight how one video became 4 different content pieces
-   - Show the generated XML file with structured format
-
-5. **Conclusion (10s)**
-   - "This demonstrates how AI can automate content repurposing across platforms"
-
-## 🐛 Challenges Faced & Solutions
+##  Challenges Faced & Solutions
 
 ### Challenge 1: YouTube API Version Compatibility
 **Problem**: The `youtube-transcript-api` library changed its API in version 1.2.3, breaking the original code.
@@ -282,7 +255,7 @@ The agent automatically saves all outputs to structured XML files. Each XML file
 - Created parsing function to extract sections from LLM output
 - Added flexible output options (auto-generated or custom filenames)
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 1. **Multi-format Output**: Add JSON, Markdown, CSV export options (XML already implemented)
 2. **Batch Processing**: Process multiple sources at once
@@ -295,43 +268,43 @@ The agent automatically saves all outputs to structured XML files. Each XML file
 9. **Google Sheets Integration**: Direct upload to Google Sheets (optional)
 10. **Database Storage**: Store outputs in database for search and retrieval
 
-## 📊 Performance Metrics
+##  Performance Metrics
 
 - **Processing Speed**: ~5-15 seconds per video/article (depending on content length)
 - **Cost Efficiency**: Groq API is free tier friendly with fast inference
 - **Accuracy**: High-quality repurposing with structured output format
 - **Supported Content Length**: Up to 15,000 characters per source
 
-## 🔒 Security & Best Practices
+##  Security & Best Practices
 
-- ✅ API keys stored in `.env` (not committed to git)
-- ✅ Input validation for URLs and file paths
-- ✅ Error handling prevents crashes
-- ✅ Timeout limits for web requests
-- ✅ Character limits prevent excessive API costs
+- API keys stored in `.env` (not committed to git)
+- Input validation for URLs and file paths
+- Error handling prevents crashes
+- Timeout limits for web requests
+- Character limits prevent excessive API costs
 
-## 📝 License
+##  License
 
 This project is open source and available for educational purposes.
 
-## 👤 Author
+##  Author
 
-Built as part of an AI automation and content intelligence project.
+Vasanth
 
 ---
 
-## 🎯 Project Deliverables Checklist
+##  Project Deliverables Checklist
 
-- [x] ✅ AI Agent Code (Python script)
-- [x] ✅ Content Extraction (Blogs, PDFs, YouTube, Text)
-- [x] ✅ Content Repurposing (4 formats)
-- [x] ✅ XML Export (Structured output with metadata)
-- [x] ✅ Documentation (This README)
-- [ ] 📹 Demo Video (Ready to record - code is tested)
-- [x] ✅ Tools & Libraries Documentation
-- [x] ✅ Step-by-Step Workflow
-- [x] ✅ Challenges & Solutions
-- [x] ✅ Future Improvements
+- [x] AI Agent Code (Python script)
+- [x] Content Extraction (Blogs, PDFs, YouTube, Text)
+- [x] Content Repurposing (4 formats)
+- [x] XML Export (Structured output with metadata)
+- [x] Documentation (This README)
+- [ ]  Demo Video (Ready to record - code is tested)
+- [x] Tools & Libraries Documentation
+- [x] Step-by-Step Workflow
+- [x] Challenges & Solutions
+- [x] Future Improvements
 
-**Status**: 🎉 **Goal Achieved!** The AI agent is fully functional and ready for demo video recording.
+**Status**:  **Goal Achieved!** The AI agent is fully functional and ready for demo video recording.
 
